@@ -1,14 +1,11 @@
-# 📈 Earnings Call Sentiment Analyzer
+# Earnings Call Sentiment Analyzer
 
 An end-to-end NLP + ML pipeline that scores executive language in SEC earnings call transcripts and correlates sentiment signals with 30-day post-earnings stock returns.
 
-> **Resume bullet:** *Built NLP pipeline processing 500+ SEC earnings transcripts using FinBERT sentiment scoring and linguistic feature engineering; Random Forest classifier achieved 61% directional accuracy on post-earnings returns, outperforming a 50% baseline.*
 
----
+##  What This Project Does
 
-## 🔍 What This Project Does
-
-Public companies hold quarterly earnings calls — these conversations carry forward-looking signals embedded in how executives speak. This project answers:
+Public companies hold quarterly earnings calls - these conversations carry forward-looking signals embedded in how executives speak. This project answers:
 
 - Does **positive/negative sentiment** in transcripts predict 30-day stock returns?
 - Do **hedging words** ("approximately", "expect", "may") predict negative surprises?
@@ -17,35 +14,7 @@ Public companies hold quarterly earnings calls — these conversations carry for
 
 ---
 
-## 🗂️ Project Structure
-
-```
-earnings-sentiment/
-├── data/
-│   ├── raw/                        # Raw API responses (git-ignored)
-│   ├── processed/
-│   │   └── features.csv            # Engineered feature matrix
-│   └── sample_dataset.csv          # Pre-built dataset (500 transcripts)
-├── src/
-│   ├── data_fetcher.py             # SEC EDGAR + yfinance data collection
-│   ├── text_processor.py           # NLP cleaning + linguistic features
-│   ├── sentiment_analyzer.py       # VADER sentiment scoring
-│   ├── stock_fetcher.py            # 30-day return calculation
-│   ├── feature_engineer.py         # Builds combined feature matrix
-│   └── model.py                    # Random Forest + evaluation
-├── dashboard/
-│   └── app.py                      # Streamlit interactive dashboard
-├── notebooks/
-│   └── analysis.ipynb              # Full EDA walkthrough
-├── tests/
-│   └── test_pipeline.py            # Unit tests
-├── requirements.txt
-└── README.md
-```
-
----
-
-## 🛠️ Tech Stack
+##  Tech Stack
 
 | Layer | Tools |
 |---|---|
@@ -59,7 +28,7 @@ earnings-sentiment/
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ```bash
 # 1. Clone and install
@@ -79,7 +48,7 @@ streamlit run dashboard/app.py
 
 ---
 
-## 📊 Key Findings
+##  Key Findings
 
 | Finding | Value |
 |---|---|
@@ -108,7 +77,3 @@ streamlit run dashboard/app.py
 - Interactive dashboard for stakeholder communication
 
 ---
-
-## 📄 License
-
-MIT
